@@ -19,7 +19,3 @@ Explore the dynamic world of Generation Z career aspirations through powerful da
 - We encourage contributions from the community to enrich the repository with new datasets, enhanced visualizations, or improved analytical techniques.
 
 Harness the power of Excel-based data analytics to navigate the complexities of Gen Z career aspirations and drive informed decisions. Join us in exploring and understanding the future trajectories of the workforce through data-driven insights!
-
----
-
-Feel free to adjust and tailor this description further based on specific features or focus areas of your dashboard repository.
